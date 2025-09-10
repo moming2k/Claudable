@@ -99,6 +99,19 @@ MODEL_MAPPING: Dict[str, Dict[str, str]] = {
         "gemini-2.5-pro": "gemini-2.5-pro",
         "gemini-2.5-flash": "gemini-2.5-flash",
     },
+    "openai_direct": {
+        # OpenAI models with unified names
+        "gpt-4o": "gpt-4o",
+        "gpt-4o-mini": "gpt-4o-mini",
+        "gpt-4": "gpt-4",
+        "gpt-4-turbo": "gpt-4-turbo",
+        "o1-preview": "o1-preview",
+        "o1-mini": "o1-mini",
+        # Legacy support
+        "gpt-3.5-turbo": "gpt-3.5-turbo",
+        # Unified mappings
+        "gpt-5": "gpt-4o",  # Map unified "gpt-5" to actual gpt-4o
+    },
 }
 
 
@@ -110,6 +123,7 @@ class CLIType(str, Enum):
     CODEX = "codex"
     QWEN = "qwen"
     GEMINI = "gemini"
+    OPENAI_DIRECT = "openai_direct"
 
 
 class BaseCLI(ABC):

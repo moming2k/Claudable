@@ -72,6 +72,12 @@ export default function HomePage() {
     codex: [
       { id: 'gpt-5', name: 'GPT-5' }
     ],
+    openai_direct: [
+      { id: 'gpt-4o', name: 'GPT-4o' },
+      { id: 'gpt-4o-mini', name: 'GPT-4o Mini' },
+      { id: 'o1-preview', name: 'o1-preview' },
+      { id: 'o1-mini', name: 'o1-mini' }
+    ],
     qwen: [
       { id: 'qwen3-coder-plus', name: 'Qwen3 Coder Plus' }
     ],
@@ -703,6 +709,7 @@ export default function HomePage() {
   const assistantOptions = [
     { id: 'claude', name: 'Claude Code', icon: '/claude.png' },
     { id: 'codex', name: 'Codex CLI', icon: '/oai.png' },
+    { id: 'openai_direct', name: 'OpenAI Direct', icon: '/oai.png' },
     { id: 'cursor', name: 'Cursor Agent', icon: '/cursor.png' },
     { id: 'gemini', name: 'Gemini CLI', icon: '/gemini.png' },
     { id: 'qwen', name: 'Qwen Coder', icon: '/qwen.png' }

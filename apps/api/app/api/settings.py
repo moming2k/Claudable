@@ -83,14 +83,15 @@ async def get_cli_status() -> Dict[str, Any]:
     """모든 CLI의 설치 상태를 확인하고 반환합니다."""
     results = {}
     
-    # 새로운 UnifiedCLIManager의 CLI 인스턴스 사용
-    from app.services.cli.unified_manager import ClaudeCodeCLI, CursorAgentCLI, CodexCLI, QwenCLI, GeminiCLI
+    # CLI 인스턴스 사용
+    from app.services.cli.adapters import ClaudeCodeCLI, CursorAgentCLI, CodexCLI, QwenCLI, GeminiCLI, OpenAIDirectCLI
     cli_instances = {
         "claude": ClaudeCodeCLI(),
         "cursor": CursorAgentCLI(),
         "codex": CodexCLI(),
         "qwen": QwenCLI(),
-        "gemini": GeminiCLI()
+        "gemini": GeminiCLI(),
+        "openai_direct": OpenAIDirectCLI()
     }
     
     # 모든 CLI를 병렬로 확인

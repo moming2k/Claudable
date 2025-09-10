@@ -101,6 +101,23 @@ const CLI_OPTIONS: CLIOption[] = [
     models: [
       { id: 'gpt-5', name: 'GPT-5' }
     ]
+  },
+  {
+    id: 'openai_direct',
+    name: 'OpenAI Direct',
+    icon: '/oai.png',
+    description: 'Direct OpenAI API integration with chat history',
+    color: 'from-green-500 to-teal-600',
+    brandColor: '#10B981',
+    downloadUrl: 'https://platform.openai.com/api-keys',
+    installCommand: 'Set OPENAI_API_KEY in environment variables',
+    enabled: true,
+    models: [
+      { id: 'gpt-4o', name: 'GPT-4o' },
+      { id: 'gpt-4o-mini', name: 'GPT-4o Mini' },
+      { id: 'o1-preview', name: 'o1-preview' },
+      { id: 'o1-mini', name: 'o1-mini' },
+    ]
   }
 ];
 
